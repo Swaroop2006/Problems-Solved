@@ -7,9 +7,8 @@ class Solution {
                 if(sentences[i].charAt(j) == ' '){
                     count++;
                 }
-                max = Math.max(max,count);
-
             }
+            max = Math.max(max,count);
         }
         return max;
     }
