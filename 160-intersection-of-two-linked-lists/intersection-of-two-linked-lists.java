@@ -11,23 +11,21 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        if(headA == null || headB == null){
-            return null;
-        }
-        ListNode p1 = headA;
-        ListNode p2 = headB;
-        while(p1 != p2){
-            if(p1 == null){
-                p1 = headB;
+        ListNode pa = headA;
+        ListNode pb = headB;
+        while(pa != pb){
+            if(pa == null){
+                pa = headB;
             }else{
-                p1 = p1.next;
+                pa = pa.next;
             }
-            if(p2 == null){
-                p2 = headA;
+
+            if(pb == null){
+                pb = headA;
             }else{
-                p2 = p2.next;
+                pb = pb.next;
             }
         }
-        return p1;
+        return pa;
     }
 }
